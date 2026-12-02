@@ -24,6 +24,13 @@ const projects = [
     tags: ['React', 'TypeScript', 'Supabase', 'AI/ML'],
     github: 'https://github.com/Sidtheogdeveloper/project-genius',
     live: 'https://projectgeniuspro.netlify.app', color: 'violet'
+  },
+  {
+    number: '04', title: 'MyRoutine', type: 'FITNESS PRODUCT · LIVE · ANDROID 2.15.7',
+    description: 'A training companion for strength, GPS cardio, progress, coaching, and community—with offline-ready logging and rewards for consistency.',
+    tags: ['Flutter', 'Dart', 'SQLite', 'Supabase', 'GPS'],
+    github: 'https://github.com/Sidtheogdeveloper/MyRoutine',
+    live: 'https://myroutine-app.vercel.app', color: 'lime'
   }
 ];
 
