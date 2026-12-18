@@ -41,6 +41,8 @@ const projects = [
   }
 ];
 
+const liveProductCount = projects.filter(project => project.live).length;
+
 const skills = [
   { label: 'Python & Data', value: 88 },
   { label: 'Web Engineering', value: 84 },
@@ -101,7 +103,7 @@ function App() {
           </div>
           <div className="stat-row">
             <div><strong>10</strong><span>PORTFOLIO<br />PROJECTS</span></div>
-            <div><strong>02</strong><span>LIVE<br />PRODUCTS</span></div>
+            <div><strong>{String(liveProductCount).padStart(2, '0')}</strong><span>LIVE<br />PRODUCTS</span></div>
             <div><strong>01</strong><span>HACKATHON<br />WIN</span></div>
           </div>
           <div className="xp-panel">
