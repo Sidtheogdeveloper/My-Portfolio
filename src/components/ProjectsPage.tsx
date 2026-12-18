@@ -76,6 +76,19 @@ const projects = [
     outcomes: ['Predictive maintenance concept for earlier intervention', 'Driver-assistance and safety alert modules', 'Fleet-oriented vehicle health and maintenance visibility'],
     modules: [['Maintenance intelligence', 'Uses data-oriented thinking to anticipate vehicle service needs before failure.'], ['Driver assistance', 'Frames safety support around timely alerts such as collision and traffic-sign awareness.'], ['Fleet management', 'Provides a model for organizing vehicles, health states and maintenance schedules.']],
     tech: ['Machine Learning', 'Python', 'Database Integration', 'Web Development', 'Data Analytics'], github: 'https://github.com/tri-tt-hik/Vehicle_maintenance_driver_assistance'
+  },
+  {
+    id: 'blueprint-ai', number: '10', title: 'Blueprint AI', classification: 'AI SYSTEM DESIGN · HOSTED PRODUCT', accent: 'cyan',
+    overview: 'An AI-powered software architecture workspace for turning an idea into an editable technical design a team can review and share.',
+    story: 'Blueprint AI takes a product brief or a reusable starter and gives it a persistent design workspace. It brings system architecture, data models, API contracts, infrastructure, documentation, and starter code together so teams can refine the design before committing to implementation. The Next.js interface pairs interactive diagrams with a FastAPI backend and PostgreSQL/pgvector for storage and retrieval.',
+    outcomes: ['Editable architecture diagrams, schemas, and API contracts in one workspace', 'Searchable starter catalog with project cloning that does not require an AI generation run', 'Role-based collaboration, read-only sharing, and PNG, SVG, and PDF exports'],
+    modules: [
+      ['Design generation', 'Turns a product brief into structured system designs, documentation, and code scaffolds that can be revised in the workspace.'],
+      ['Interactive workspace', 'Uses React Flow for diagrams and keeps architecture, data models, APIs, and deployment decisions together.'],
+      ['Reuse & collaboration', 'Start from a curated template, collaborate in project rooms, or share a read-only design with reviewers.']
+    ],
+    tech: ['Next.js', 'React', 'TypeScript', 'FastAPI', 'PostgreSQL', 'pgvector', 'React Flow', 'Liveblocks', 'Docker'],
+    github: 'https://github.com/Sidtheogdeveloper/BlueprintAI', live: 'https://blueprint-ai-studio-app.vercel.app'
   }
 ];
 

@@ -31,6 +31,13 @@ const projects = [
     tags: ['Flutter', 'Dart', 'SQLite', 'Supabase', 'GPS'],
     github: 'https://github.com/Sidtheogdeveloper/MyRoutine',
     live: 'https://myroutine-app.vercel.app', color: 'lime'
+  },
+  {
+    number: '05', title: 'Blueprint AI', type: 'AI SYSTEM DESIGN · HOSTED PRODUCT',
+    description: 'An AI architecture workspace that turns a product brief into editable system diagrams, database models, and API contracts, with starter templates and shareable exports.',
+    tags: ['Next.js', 'TypeScript', 'FastAPI', 'PostgreSQL', 'React Flow'],
+    github: 'https://github.com/Sidtheogdeveloper/BlueprintAI',
+    live: 'https://blueprint-ai-studio-app.vercel.app', color: 'cyan'
   }
 ];
 
@@ -93,7 +100,7 @@ function App() {
             <div><p className="mini-label">CURRENT ROLE</p><h2>CS Engineer<br />in progress</h2><p className="location"><MapPin size={14} /> Chennai, India</p></div>
           </div>
           <div className="stat-row">
-            <div><strong>09</strong><span>PORTFOLIO<br />PROJECTS</span></div>
+            <div><strong>10</strong><span>PORTFOLIO<br />PROJECTS</span></div>
             <div><strong>02</strong><span>LIVE<br />PRODUCTS</span></div>
             <div><strong>01</strong><span>HACKATHON<br />WIN</span></div>
           </div>
